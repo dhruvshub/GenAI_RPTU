@@ -1,0 +1,21 @@
+{
+  "pair_id": "yadav-pair2",
+  "domain": "astrophysics / galaxy dynamics",
+  "paper_a": {
+    "title": "A Galaxy Lacking Dark Matter",
+    "authors": "van Dokkum et al.",
+    "year": 2018,
+    "doi_or_url": "https://arxiv.org/abs/1803.10237"
+  },
+  "paper_b": {
+    "title": "A Distance of 13 Mpc Resolves the Claimed Anomalies of the Galaxy Lacking Dark Matter",
+    "authors": "Trujillo et al.",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1806.10141"
+  },
+  "conflicting_claim": "NGC1052-DF2 contains little or no dark matter.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "van Dokkum et al., PDF pp. 1–2 and Figure 3: adopting about 20 Mpc, the authors use ten globular-cluster velocities to infer a low dispersion and a dynamical mass close to the estimated stellar mass. https://arxiv.org/pdf/1803.10237",
+  "evidence_b": "Trujillo et al., Section 4.1 and Figure 5 (PDF pp. 5–7): the tip of the red giant branch gives 13.4 ± 1.14 Mpc; the authors argue that a distance near 13 Mpc resolves the apparent dark-matter deficit. https://arxiv.org/pdf/1806.10141",
+  "explanation": "The two papers reach opposite conclusions about whether the galaxy lacks dark matter because they adopt different distances (about 20 vs about 13 Mpc), measured with different methods. The distance changes the inferred luminosity, size and stellar mass, and therefore whether the measured velocity dispersion implies a dark-matter deficit. Paper B argues the lower distance removes the anomaly. At fixed observed flux and velocity dispersion, stellar mass scales as distance squared and dynamical mass approximately linearly with distance. The shorter distance is the second paper’s claim, not a settled conclusion of later literature."
+}

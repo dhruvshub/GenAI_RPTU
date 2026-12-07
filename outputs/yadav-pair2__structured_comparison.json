@@ -1,0 +1,9 @@
+{
+  "conflicting_claim": "Whether the ultra-diffuse galaxy NGC1052-DF2 is essentially devoid of dark matter (Paper A) or contains a normal dark‑matter halo (Paper B).",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A, using the assumed 20 Mpc distance and globular‑cluster velocity dispersions, finds a halo‑to‑stellar mass ratio near unity, implying little or no dark matter. Paper B re‑examines the same data, argues the galaxy is only 13 Mpc away, and shows that the revised distance yields a much higher mass and a halo‑to‑stellar mass ratio >20, indicating a typical dark‑matter content. The two studies thus reach opposite conclusions about the galaxy’s dark‑matter presence.",
+  "_valid_type": true,
+  "_pair_id": "yadav-pair2",
+  "_strategy": "structured_comparison",
+  "_model": "openai/gpt-oss-120b"
+}

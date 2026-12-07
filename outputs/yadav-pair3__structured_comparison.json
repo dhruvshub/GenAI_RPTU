@@ -1,0 +1,9 @@
+{
+  "conflicting_claim": "Paper A reports a detection of primordial B‑mode polarization corresponding to a tensor‑to‑scalar ratio r≈0.20, while Paper B finds no statistically significant tensor signal and sets an upper limit r < 0.12.",
+  "conflict_type": "replication_failure",
+  "explanation": "Both studies analyze the same sky region and aim to measure the tensor‑to‑scalar ratio r. Paper A, using only BICEP2 data, claims a >5σ detection of r≈0.20 despite acknowledging possible dust contamination. Paper B, a later joint analysis that incorporates Planck high‑frequency data to model dust, does not reproduce this detection and instead attributes the B‑mode excess to dust, yielding only an upper limit on r. The discrepancy arises because the newer, more comprehensive analysis fails to confirm the earlier claimed detection.",
+  "_valid_type": true,
+  "_pair_id": "yadav-pair3",
+  "_strategy": "structured_comparison",
+  "_model": "openai/gpt-oss-120b"
+}

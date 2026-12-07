@@ -1,0 +1,10 @@
+pair_id,strategy,gold_type,model_type,type_correct,claim_correct,explanation_score,notes
+yadav-pair1,few_shot,methodological_disagreement,replication_failure,no,yes,5,Correct claim and baseline-fitting/significance explanation; gold class differs.
+yadav-pair1,structured_comparison,methodological_disagreement,replication_failure,no,yes,5,Correct claim and baseline-fitting/significance explanation; gold class differs.
+yadav-pair1,zero_shot,methodological_disagreement,replication_failure,no,yes,5,Correct claim and baseline-fitting/significance explanation; gold class differs.
+yadav-pair2,few_shot,contradictory_results,methodological_disagreement,no,yes,3,Correct distance dispute but incorrectly says stellar and halo masses increase at shorter distance.
+yadav-pair2,structured_comparison,contradictory_results,contradictory_results,yes,yes,3,Correct distance dispute but incorrectly claims a higher mass at shorter distance; mass-ratio change needs explanation.
+yadav-pair2,zero_shot,contradictory_results,contradictory_results,yes,yes,3,Correct distance dispute but incorrectly says stellar and halo masses increase at shorter distance.
+yadav-pair3,few_shot,outdated_information,contradictory_results,no,yes,4,Correct primordial-tensor dispute and dust mechanism; fully explained by dust overstates the gold.
+yadav-pair3,structured_comparison,outdated_information,replication_failure,no,yes,4,Correct primordial-tensor dispute and Planck dust mechanism; misframes reinterpretation as replication failure.
+yadav-pair3,zero_shot,outdated_information,contradictory_results,no,yes,4,Correct primordial-tensor dispute and foreground mechanism; dust attribution is too categorical.

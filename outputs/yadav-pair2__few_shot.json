@@ -1,0 +1,9 @@
+{
+  "conflicting_claim": "NGC1052-DF2 is a galaxy without significant dark matter.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A measures a low velocity dispersion and, assuming a distance of ~20 Mpc, infers a halo‑to‑stellar mass ratio near unity, concluding the galaxy lacks dark matter. Paper B re‑evaluates the distance, arguing it is only 13 Mpc, which increases the inferred stellar and halo masses and yields a normal dark‑matter fraction. The disagreement stems from different distance determinations, leading to opposite conclusions about the galaxy’s dark‑matter content.",
+  "_valid_type": true,
+  "_pair_id": "yadav-pair2",
+  "_strategy": "few_shot",
+  "_model": "openai/gpt-oss-120b"
+}

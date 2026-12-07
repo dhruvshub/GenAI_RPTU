@@ -1,0 +1,9 @@
+{
+  "conflicting_claim": "BICEP2 reports a detection of primordial gravitational waves with tensor‑to‑scalar ratio r≈0.20, whereas the joint BICEP2/Keck‑Array‑Planck analysis finds no statistically significant tensor signal and places an upper limit r < 0.12.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A interprets the excess B‑mode power as evidence for inflationary tensors, reporting r = 0.20^{+0.07}_{-0.05}. Paper B incorporates Planck multi‑frequency data to model polarized dust emission more robustly and concludes that the observed B‑modes are fully explained by dust, yielding only an upper bound on r. The two studies thus reach opposite conclusions about the presence of a primordial gravitational‑wave signal.",
+  "_valid_type": true,
+  "_pair_id": "yadav-pair3",
+  "_strategy": "few_shot",
+  "_model": "openai/gpt-oss-120b"
+}

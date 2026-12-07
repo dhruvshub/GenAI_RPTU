@@ -1,0 +1,9 @@
+{
+  "conflicting_claim": "Paper A reports a ~20 ppb detection of phosphine in Venus’s atmosphere, while Paper B finds no statistically significant phosphine signal in the same ALMA data.",
+  "conflict_type": "replication_failure",
+  "explanation": "Both studies address whether phosphine is present in Venus’s cloud decks using the same 267‑GHz ALMA observations. Paper A interprets a single spectral line as a >10 σ detection, whereas Paper B re‑analyses the data, identifies flaws in the baseline fitting, and reports only a ~2 σ feature that does not meet significance criteria. The later re‑analysis therefore fails to reproduce the original detection.",
+  "_valid_type": true,
+  "_pair_id": "yadav-pair1",
+  "_strategy": "structured_comparison",
+  "_model": "openai/gpt-oss-120b"
+}

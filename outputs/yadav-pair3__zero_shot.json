@@ -1,0 +1,9 @@
+{
+  "conflicting_claim": "Paper A claims a detection of primordial gravitational waves with tensor-to-scalar ratio r≈0.20, whereas Paper B finds no significant tensor signal and places an upper limit r<0.12.",
+  "conflict_type": "contradictory_results",
+  "explanation": "The two studies address the same measurement of B‑mode polarization but reach opposite conclusions about the presence of inflationary tensors. Paper A attributes the excess B‑mode power to a high r value, while Paper B, using joint BICEP2/Keck and Planck data and accounting for dust foregrounds, attributes the excess to dust and reports only an upper limit on r. The differing treatment of foreground dust and inclusion of Planck high‑frequency data lead to these contradictory results.",
+  "_valid_type": true,
+  "_pair_id": "yadav-pair3",
+  "_strategy": "zero_shot",
+  "_model": "openai/gpt-oss-120b"
+}

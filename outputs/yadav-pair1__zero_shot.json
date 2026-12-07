@@ -1,0 +1,9 @@
+{
+  "conflicting_claim": "Paper A reports a statistically significant detection of phosphine in Venus's atmosphere, while Paper B finds no statistically significant evidence for phosphine in the same data.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A interprets millimeter-wave observations as a ~15‑sigma phosphine signal, inferring ~20 ppb abundance. Paper B re‑analyzes the identical ALMA dataset, identifies methodological issues with the spectral baseline fitting, and concludes the feature is only ~2 sigma, below significance. Thus the later study cannot reproduce the earlier claimed detection.",
+  "_valid_type": true,
+  "_pair_id": "yadav-pair1",
+  "_strategy": "zero_shot",
+  "_model": "openai/gpt-oss-120b"
+}

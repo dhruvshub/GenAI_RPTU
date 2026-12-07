@@ -1,0 +1,9 @@
+{
+  "conflicting_claim": "Phosphine (PH₃) is present in the atmosphere of Venus at detectable levels.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A reports a ~15‑sigma detection of PH₃ (~20 ppb) from JCMT and ALMA spectra, interpreting the line as real. Paper B re‑analyses the same ALMA 267‑GHz data, identifies problems with the polynomial baseline fitting, and finds only a ~2‑sigma feature, concluding there is no statistically significant phosphine signal. The later study therefore cannot reproduce the earlier claimed detection.",
+  "_valid_type": true,
+  "_pair_id": "yadav-pair1",
+  "_strategy": "few_shot",
+  "_model": "openai/gpt-oss-120b"
+}

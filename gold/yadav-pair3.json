@@ -1,0 +1,21 @@
+{
+  "pair_id": "yadav-pair3",
+  "domain": "cosmology",
+  "paper_a": {
+    "title": "Detection of B-Mode Polarization at Degree Angular Scales by BICEP2",
+    "authors": "BICEP2 Collaboration",
+    "year": 2014,
+    "doi_or_url": "https://arxiv.org/abs/1403.3985"
+  },
+  "paper_b": {
+    "title": "A Joint Analysis of BICEP2/Keck Array and Planck Data",
+    "authors": "BICEP2/Keck Array and Planck Collaborations",
+    "year": 2015,
+    "doi_or_url": "https://arxiv.org/abs/1502.00612"
+  },
+  "conflicting_claim": "The observed degree-scale B-mode polarization is evidence of primordial gravitational waves (tensor-to-scalar ratio r around 0.2).",
+  "conflict_type": "outdated_information",
+  "evidence_a": "BICEP2, Figures 10–11 (PDF p. 20): the tensor interpretation without foreground subtraction yields r = 0.20 (+0.07/-0.05); dust-model uncertainty is explicitly discussed. https://arxiv.org/pdf/1403.3985",
+  "evidence_b": "BICEP2/Keck and Planck, fiducial analysis and Figure 6 (PDF p. 10 for numerical result): the joint fit includes polarized dust and gives r_0.05 < 0.12 at 95% confidence, with no significant primordial tensor detection. https://arxiv.org/pdf/1502.00612",
+  "explanation": "Both studies accept the observed B-mode excess. The later joint analysis adds Planck frequency information to constrain Galactic dust and finds no statistically significant primordial tensor signal. The disagreement concerns attribution, not the existence of B-mode polarization."
+}

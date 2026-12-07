@@ -1,0 +1,9 @@
+{
+  "conflicting_claim": "Paper A claims NGC1052-DF2 lacks dark matter (M_halo/M_star ≈ 1), while Paper B argues the galaxy has a normal dark‑matter halo (M_halo/M_star > 20) once a shorter distance is adopted.",
+  "conflict_type": "contradictory_results",
+  "explanation": "The two studies interpret the same galaxy’s mass budget differently. Paper A, using a distance of ~20 Mpc, finds an unusually low velocity dispersion implying negligible dark matter. Paper B re‑evaluates the distance to ~13 Mpc, which increases the inferred stellar mass and halo mass, restoring a typical dark‑matter fraction. Thus they report opposing conclusions about the galaxy’s dark‑matter content.",
+  "_valid_type": true,
+  "_pair_id": "yadav-pair2",
+  "_strategy": "zero_shot",
+  "_model": "openai/gpt-oss-120b"
+}
